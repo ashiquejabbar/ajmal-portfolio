@@ -46,6 +46,7 @@ CATEGORIES = {
     "bday partys": ("Birthday Parties", "birthdays"),
     "pixieset": ("Events", "events"),
     "joy alukkas": ("Jewellery", "jewellery"),
+    "national day": ("National Day", "national-day"),
 }
 
 
