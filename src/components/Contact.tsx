@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import { gsap, prefersReducedMotion, SplitText, useGSAP } from "@/lib/gsap";
 import { profile } from "@/data/site";
 import { scrollToTarget, useLenis } from "./SmoothScroll";
+import Slate from "./monitor/Slate";
 
 function Magnetic({ children, className = "", ...rest }: React.AnchorHTMLAttributes<HTMLAnchorElement>) {
   const el = useRef<HTMLAnchorElement>(null);
@@ -59,11 +60,8 @@ export default function Contact() {
   };
 
   return (
-    <footer ref={root} id="contact" className="relative overflow-hidden px-4 pt-28 pb-6 md:px-8 md:pt-44">
-      <div className="mb-14 flex items-center gap-4 font-mono text-[11px] tracking-[0.2em] text-mute uppercase">
-        <span className="rec-dot text-rec">●</span> Now booking — Dubai &amp; UAE
-        <span className="h-px flex-1 bg-line" />
-      </div>
+    <footer ref={root} id="contact" data-scene="07" data-scene-label="Booking" className="relative overflow-hidden px-4 pt-28 pb-6 md:px-8 md:pt-44">
+      <Slate scene="07" take="∞">Now booking — Dubai &amp; UAE</Slate>
 
       <div className="cta relative">
         <h2 className="font-serif text-[17vw] leading-[0.82] md:text-[11vw]">

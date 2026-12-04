@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { gsap, prefersReducedMotion, useGSAP } from "@/lib/gsap";
 import { gear, skills } from "@/data/site";
+import Slate from "./monitor/Slate";
 
 /** Skills as a clean numbered list, plus the kit grid. */
 export default function Toolkit() {
@@ -18,11 +19,8 @@ export default function Toolkit() {
   );
 
   return (
-    <section ref={root} id="toolkit" className="bg-ink-2 px-4 py-28 md:px-8 md:py-44">
-      <div className="mb-14 flex items-center gap-4 font-mono text-[11px] tracking-[0.2em] text-mute uppercase">
-        <span className="text-rec">●</span> Toolkit — Craft
-        <span className="h-px flex-1 bg-line" />
-      </div>
+    <section ref={root} id="toolkit" data-scene="06" data-scene-label="Craft" className="bg-ink-2 px-4 py-28 md:px-8 md:py-44">
+      <Slate scene="06">Toolkit — Craft</Slate>
 
       <div className="grid gap-16 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-5">

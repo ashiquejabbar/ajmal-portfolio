@@ -7,6 +7,7 @@ import { allOrdered, categories, fmtDuration, works, type WorkItem } from "@/dat
 import { profile } from "@/data/site";
 import { lockPage } from "@/lib/overlay";
 import { registerAutoplay } from "@/lib/autoplay";
+import Slate from "./monitor/Slate";
 
 const PAGE = 24;
 
@@ -497,7 +498,8 @@ export default function Gallery() {
     }`;
 
   return (
-    <section ref={root} id="portfolio" data-hide-nav className="relative px-4 py-24 md:px-8 md:py-36">
+    <section ref={root} id="portfolio" data-scene="03" data-scene-label="Archive" data-hide-nav className="relative px-4 py-24 md:px-8 md:py-36">
+      <Slate scene="03" className="mb-10">Portfolio — The archive</Slate>
       <div className="mb-10 flex flex-col justify-between gap-6 md:mb-14 md:flex-row md:items-end">
         <h2 className="gal-title font-serif text-[16vw] leading-[0.85] md:text-[6.5vw]">
           <span className="line-mask block">

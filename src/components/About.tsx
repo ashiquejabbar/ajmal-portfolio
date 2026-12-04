@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { gsap, SplitText, useGSAP } from "@/lib/gsap";
 import { profile, process } from "@/data/site";
+import Slate from "./monitor/Slate";
 
 export default function About() {
   const root = useRef<HTMLElement>(null);
@@ -64,11 +65,8 @@ export default function About() {
   );
 
   return (
-    <section ref={root} id="about" className="relative px-4 py-28 md:px-8 md:pt-24 md:pb-28">
-      <div className="mb-14 flex items-center gap-4 font-mono text-[11px] tracking-[0.2em] text-mute uppercase">
-        <span className="text-rec">●</span> About — Director’s note
-        <span className="h-px flex-1 bg-line" />
-      </div>
+    <section ref={root} id="about" data-scene="04" data-scene-label="Director’s note" className="relative px-4 py-28 md:px-8 md:pt-24 md:pb-28">
+      <Slate scene="04">About — Director’s note</Slate>
 
       <div className="grid gap-12 md:grid-cols-12 md:gap-8">
         <div className="about-photos relative w-full max-w-sm pb-4 md:col-span-4 md:max-w-none">

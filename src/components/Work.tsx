@@ -6,6 +6,7 @@ import { profile, projects, type Project } from "@/data/site";
 import { openWork, works } from "@/data/works";
 import { registerAutoplay } from "@/lib/autoplay";
 import { scrollToTarget, useLenis } from "./SmoothScroll";
+import Slate from "./monitor/Slate";
 
 type Q = (v: number) => void;
 
@@ -224,7 +225,9 @@ export default function Work() {
   );
 
   return (
-    <section ref={root} id="work" className="relative overflow-hidden py-24 md:flex md:h-[100svh] md:flex-col md:justify-center md:py-0">
+    <section ref={root} id="work" data-scene="02" data-scene-label="Selected reels" className="relative overflow-hidden py-24 md:flex md:h-[100svh] md:flex-col md:justify-center md:py-0">
+      {/* phones: slate on top. Desktop pins this section at full height, so the slate moves into the header row */}
+      <Slate scene="02" className="mb-8 px-4 md:hidden">Work — Selected reels</Slate>
       <div className="mb-10 flex items-end justify-between px-4 md:mb-12 md:px-8">
         <h2 className="work-title font-serif text-[16vw] leading-[0.85] md:text-[6.5vw]">
           <span className="line-mask block">
@@ -234,9 +237,12 @@ export default function Work() {
             <span className="wt block pl-[8vw] italic">reels</span>
           </span>
         </h2>
-        <p className="hidden max-w-[16rem] text-right text-sm text-bone/70 md:block">
-          Jewellery, real estate, food, fitness and travel films. Hover a frame to preview, select it to watch in full quality.
-        </p>
+        <div className="hidden w-[22rem] md:block">
+          <p className="ml-auto max-w-[16rem] text-right text-sm text-bone/70">
+            Jewellery, real estate, food, fitness and travel films. Hover a frame to preview, select it to watch in full quality.
+          </p>
+          <Slate scene="02" className="mt-5">Selected reels</Slate>
+        </div>
       </div>
 
       <p className="mb-4 px-4 font-mono text-[10px] tracking-[0.2em] text-mute uppercase md:hidden">Swipe to browse →</p>

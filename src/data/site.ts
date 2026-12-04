@@ -4,7 +4,8 @@
 export const profile = {
   firstName: "Ajmal",
   lastName: "Yaseen",
-  role: "Videographer / Photographer",
+  role: "Videographer / Photographer / Editor",
+  disciplines: ["Videographer", "Photographer", "Editor"], // shown in the hero
   location: "International City, Dubai",
   phone: "+971 54 380 5484",
   phoneHref: "tel:+971543805484",

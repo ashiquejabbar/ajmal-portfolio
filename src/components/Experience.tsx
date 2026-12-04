@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { gsap, prefersReducedMotion, useGSAP } from "@/lib/gsap";
 import { experience } from "@/data/site";
+import Slate from "./monitor/Slate";
 
 export default function Experience() {
   const root = useRef<HTMLElement>(null);
@@ -24,11 +25,8 @@ export default function Experience() {
   );
 
   return (
-    <section ref={root} id="experience" className="px-4 py-28 md:px-8 md:pt-28 md:pb-44">
-      <div className="mb-14 flex items-center gap-4 font-mono text-[11px] tracking-[0.2em] text-mute uppercase">
-        <span className="text-rec">●</span> Experience — Call sheet
-        <span className="h-px flex-1 bg-line" />
-      </div>
+    <section ref={root} id="experience" data-scene="05" data-scene-label="Call sheet" className="px-4 py-28 md:px-8 md:pt-28 md:pb-44">
+      <Slate scene="05">Experience — Call sheet</Slate>
 
       <h2 className="xp-head mb-16 font-serif text-[14vw] leading-[0.85] md:text-[7vw]">
         <span className="line-mask block">

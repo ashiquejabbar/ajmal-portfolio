@@ -16,6 +16,7 @@ import Experience from "./Experience";
 import Toolkit from "./Toolkit";
 import Contact from "./Contact";
 import FloatingContact from "./FloatingContact";
+import MonitorOverlay from "./monitor/MonitorOverlay";
 
 export default function Site() {
   const [ready, setReady] = useState(false);
@@ -67,6 +68,7 @@ export default function Site() {
       </main>
       <Contact />
       <FloatingContact />
+      <MonitorOverlay ready={ready} />
     </SmoothScroll>
   );
 }
